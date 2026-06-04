@@ -1,0 +1,42 @@
+Task 7: Decision Tree - Detailed Documentation
+
+1.Abstract
+This project demonstrates the implementation of a Decision Tree classifier using the Titanic dataset
+to predict passenger survival. The model learns patterns from features such as age, gender, class,
+and fare.
+
+2.Introduction
+Decision Trees are supervised machine learning algorithms used for classification and regression.
+They split the dataset into subsets based on feature values, forming a tree-like structure.
+
+3Dataset Description
+The dataset includes features like Pclass, Sex, Age, and Fare. The target variable is Survived,
+indicating whether a passenger survived or not.
+
+4.Methodology
+The dataset is preprocessed by encoding categorical values. It is then split into training and testing
+sets. A Decision Tree Classifier is trained and evaluated using accuracy and precision.
+
+5.Decision Tree Algorithm
+The algorithm selects the best feature to split the data using metrics like Gini Impurity. It continues
+splitting until stopping criteria are met.
+
+6.Gini Impurity
+Gini Impurity measures how often a randomly chosen element would be incorrectly labeled. Lower
+values indicate better splits.
+
+7.Pruning
+Pruning reduces the size of the tree by removing branches that do not provide significant power in
+predicting the target variable, helping prevent overfitting.
+
+8.Results
+The model achieved good accuracy and precision, indicating effective classification performance on
+the dataset.
+
+9.Conclusion
+Decision Trees are simple yet powerful models for classification tasks. Proper tuning and pruning
+improve their performance and generalization.
+
+10.Interview Questions
+1. What is a Decision Tree? 2. What is Gini Impurity? 3. Explain pruning. 4. How does splitting
+work? 5. How do you evaluate models?
